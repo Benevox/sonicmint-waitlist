@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0d10;
+  --color-violet: #8b5cf6;
+  --color-lavender: #b696ff;
+  --color-lime: #c7f65c;
+  --color-pink: #ef4da9;
+
+  --animate-vinyl: vinyl 9s linear infinite;
+  --animate-soundwave: soundwave 1.1s ease-in-out infinite alternate;
+
+  --animate-equalize: equalize 0.7s ease-in-out infinite alternate;
+  --animate-heartbeat: heartbeat 1.6s ease-in-out infinite;
+
+  @keyframes equalize {
+    from { transform: scaleY(0.6); }
+    to { transform: scaleY(1.25); }
+  }
+
+  @keyframes heartbeat {
+    0%, 45%, 100% { transform: scale(1); }
+    10%, 30% { transform: scale(1.25); }
+    20% { transform: scale(1); }
+  }
+
+  --animate-stripes: stripes 4s linear infinite;
+
+  @keyframes stripes {
+    to { transform: translateX(56px); }
+  }
+
+  @keyframes vinyl {
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes soundwave {
+    from { transform: scaleY(0.35); }
+    to { transform: scaleY(1.15); }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-source-sans), sans-serif;
+  --font-display: var(--font-sora), sans-serif;
+  --font-button: var(--font-inter), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Each waveform bar stretches from its own middle. */
+.animate-equalize {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Admin view lives in src/components/admin. */

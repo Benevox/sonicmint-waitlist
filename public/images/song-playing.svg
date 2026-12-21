@@ -1,0 +1,47 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="song playing">
+<rect width="200" height="50" rx="25" fill="#8B5CF6"/>
+<path id="pause" d="M35 16H31.25C30.8522 16 30.4706 16.158 30.1893 16.4393C29.908 16.7206 29.75 17.1022 29.75 17.5V32.5C29.75 32.8978 29.908 33.2794 30.1893 33.5607C30.4706 33.842 30.8522 34 31.25 34H35C35.3978 34 35.7794 33.842 36.0607 33.5607C36.342 33.2794 36.5 32.8978 36.5 32.5V17.5C36.5 17.1022 36.342 16.7206 36.0607 16.4393C35.7794 16.158 35.3978 16 35 16ZM35 32.5H31.25V17.5H35V32.5ZM25.25 16H21.5C21.1022 16 20.7206 16.158 20.4393 16.4393C20.158 16.7206 20 17.1022 20 17.5V32.5C20 32.8978 20.158 33.2794 20.4393 33.5607C20.7206 33.842 21.1022 34 21.5 34H25.25C25.6478 34 26.0294 33.842 26.3107 33.5607C26.592 33.2794 26.75 32.8978 26.75 32.5V17.5C26.75 17.1022 26.592 16.7206 26.3107 16.4393C26.0294 16.158 25.6478 16 25.25 16ZM25.25 32.5H21.5V17.5H25.25V32.5Z" fill="white"/>
+<g id="waveform" clip-path="url(#clip0_0_9)">
+<line id="Line" x1="52.8971" y1="26.5701" x2="52.8971" y2="23.43" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_2" x1="57.8971" y1="26.1482" x2="57.8971" y2="23.8516" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_3" x1="62.8971" y1="29.0864" x2="62.8971" y2="20.9138" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_4" x1="67.8971" y1="27.3701" x2="67.8971" y2="22.63" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_5" x1="72.8971" y1="28.5627" x2="72.8971" y2="21.4373" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_6" x1="77.8971" y1="27.3843" x2="77.8971" y2="22.6158" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_7" x1="82.8971" y1="25.5447" x2="82.8971" y2="24.4555" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_8" x1="87.8971" y1="26.4773" x2="87.8971" y2="23.5225" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_9" x1="92.8971" y1="25.6394" x2="92.8971" y2="24.3605" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_10" x1="97.8971" y1="27.7219" x2="97.8971" y2="22.2779" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_11" x1="102.897" y1="28.0022" x2="102.897" y2="21.998" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_12" x1="107.897" y1="27.3518" x2="107.897" y2="22.648" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_13" x1="112.897" y1="29.6909" x2="112.897" y2="20.309" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_14" x1="117.897" y1="26.844" x2="117.897" y2="23.1561" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_15" x1="122.897" y1="26.99" x2="122.897" y2="23.0102" stroke-width="3" stroke-linecap="round" stroke="#C7F65C"/>
+<line id="Line_16" opacity="0.8" x1="127.897" y1="26.5361" x2="127.897" y2="23.464" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_17" opacity="0.8" x1="132.897" y1="27.844" x2="132.897" y2="22.1562" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_18" opacity="0.8" x1="137.897" y1="26.2126" x2="137.897" y2="23.7872" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_19" opacity="0.8" x1="142.897" y1="29.2959" x2="142.897" y2="20.7039" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_20" opacity="0.8" x1="147.897" y1="29.1572" x2="147.897" y2="20.8428" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_21" opacity="0.8" x1="152.897" y1="25.23" x2="152.897" y2="24.77" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_22" opacity="0.8" x1="157.897" y1="28.8218" x2="157.897" y2="21.1783" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_23" opacity="0.8" x1="162.897" y1="26.0271" x2="162.897" y2="23.9727" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_24" opacity="0.8" x1="167.897" y1="27.7175" x2="167.897" y2="22.2824" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_25" opacity="0.8" x1="172.897" y1="25.4109" x2="172.897" y2="24.5891" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_26" opacity="0.8" x1="177.897" y1="27.1851" x2="177.897" y2="22.8149" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_27" opacity="0.8" x1="182.897" y1="26.6731" x2="182.897" y2="23.3268" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_28" opacity="0.8" x1="187.897" y1="25.8672" x2="187.897" y2="24.1327" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_29" opacity="0.8" x1="192.897" y1="29.394" x2="192.897" y2="20.6057" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_30" opacity="0.8" x1="197.897" y1="29.1084" x2="197.897" y2="20.8917" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_31" opacity="0.8" x1="202.897" y1="25.3335" x2="202.897" y2="24.6663" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_32" opacity="0.8" x1="207.897" y1="25.855" x2="207.897" y2="24.1452" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_33" opacity="0.8" x1="212.897" y1="25.533" x2="212.897" y2="24.4668" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+<line id="Line_34" opacity="0.8" x1="217.897" y1="26.5337" x2="217.897" y2="23.4663" stroke-width="3" stroke-linecap="round" stroke="#C4B5FD"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_9">
+<rect width="130.853" height="16" fill="white" transform="translate(49.1471 17)"/>
+</clipPath>
+</defs>
+</svg>
