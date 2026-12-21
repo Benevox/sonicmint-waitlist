@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { HeroArt } from "@/components/ui/hero-art";
 import { JoinButton } from "@/components/ui/join-button";
 import { Logo } from "@/components/ui/logo";
 
@@ -35,14 +36,7 @@ export function Hero() {
           unoptimized
           className="pointer-events-none absolute left-[-31.2%] top-[-23.1%] h-[155.6%] w-[158.6%] max-w-none"
         />
-        <Image
-          src="/images/hero-art.png"
-          alt="Headphones, music player, vinyl record and keyboard"
-          fill
-          loading="eager"
-          sizes="(min-width: 1024px) 34vw, 420px"
-          className="object-cover [mask-image:url(/images/hero-art-mask.svg)] [mask-size:100%_100%]"
-        />
+        <HeroArt />
       </div>
     </section>
   );
