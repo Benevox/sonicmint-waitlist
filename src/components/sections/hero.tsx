@@ -8,7 +8,7 @@ export function Hero() {
     <section className="relative mx-auto w-full max-w-[1512px] px-6 pt-8 lg:h-svh lg:min-h-[520px] lg:px-0 lg:pt-[clamp(20px,5svh,48px)]">
       <nav className="flex items-center justify-between gap-4 lg:mx-[6.35%]">
         <Logo />
-        <JoinButton className="max-sm:px-5 max-sm:py-3 max-sm:text-sm" />
+        <JoinButton compact className="max-sm:px-5 max-sm:py-3 max-sm:text-sm" />
       </nav>
 
       <div className="relative z-10 pt-16 lg:absolute lg:left-[6.35%] lg:top-[calc(50%+clamp(35px,2.5svh+25px,50px))] lg:w-[43%] lg:max-w-[650px] lg:-translate-y-1/2 lg:pt-0">
