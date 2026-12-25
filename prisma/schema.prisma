@@ -1,6 +1,8 @@
 generator client {
   provider = "prisma-client"
   output   = "../src/generated/prisma"
+  // The server runs on Cloudflare Workers.
+  runtime  = "cloudflare"
 }
 
 datasource db {

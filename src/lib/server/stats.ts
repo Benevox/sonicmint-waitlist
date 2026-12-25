@@ -13,7 +13,8 @@ function weekStart(date: Date): number {
 }
 
 export async function waitlistStats(now = new Date()): Promise<Stats> {
-  const entries = db().waitlistEntry;
+  const client = db();
+  const entries = client.waitlistEntry;
   const since = (ms: number) => new Date(now.getTime() - ms);
   const currentWeek = weekStart(now);
   const earliest = new Date(currentWeek - (MAX_WEEKS - 1) * WEEK);
@@ -22,7 +23,7 @@ export async function waitlistStats(now = new Date()): Promise<Stats> {
     entries.count(),
     entries.count({ where: { createdAt: { gte: since(WEEK) } } }),
     entries.count({ where: { createdAt: { gte: since(2 * WEEK), lt: since(WEEK) } } }),
-    db().$queryRaw<{ week: string; count: number }[]>`
+    client.$queryRaw<{ week: string; count: number }[]>`
       SELECT to_char(date_trunc('week', created_at AT TIME ZONE 'UTC'), 'YYYY-MM-DD') AS week,
              count(*)::int AS count
       FROM waitlist_entries

@@ -1,0 +1,14 @@
+// Cloudflare Workers. `pnpm preview` runs this locally, `pnpm run deploy` publishes it.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sonicmint-waitlist",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "sonicmint-waitlist" }],
+  "images": { "binding": "IMAGES" },
+  // Variables set in the Cloudflare dashboard survive a deploy.
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}

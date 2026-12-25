@@ -1,12 +1,30 @@
 import "server-only";
+import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@/generated/prisma/client";
 
-export const isConfigured = () => Boolean(process.env.DATABASE_URL && (process.env.JWT_SECRET ?? "").length >= 32);
+/**
+ * On Cloudflare a hosted database is reached through Hyperdrive: Workers can't accept a
+ * certificate from a private authority, such as Supabase's, on their own.
+ */
+function hyperdrive(): string | undefined {
+  if (globalThis.navigator?.userAgent !== "Cloudflare-Workers") return undefined;
+  const env = getCloudflareContext().env as { HYPERDRIVE?: { connectionString: string } };
+  return env.HYPERDRIVE?.connectionString;
+}
 
-function connect() {
-  const url = process.env.DATABASE_URL!;
-  const local = ["localhost", "127.0.0.1"].includes(new URL(url).hostname);
+const databaseUrl = () => hyperdrive() ?? process.env.DATABASE_URL;
+
+export const isConfigured = () => Boolean(databaseUrl() && (process.env.JWT_SECRET ?? "").length >= 32);
+
+/**
+ * Workers can't share a connection between requests, so make a client for each
+ * piece of work and don't keep it.
+ */
+export function db() {
+  const url = databaseUrl()!;
+  // Neither needs TLS from here: Hyperdrive makes its own connection to the database.
+  const local = Boolean(hyperdrive()) || ["localhost", "127.0.0.1"].includes(new URL(url).hostname);
   const ca = process.env.DATABASE_CA;
   return new PrismaClient({
     adapter: new PrismaPg({
@@ -14,13 +32,10 @@ function connect() {
       // Hosted connections are encrypted. The server's certificate is only checked
       // when DATABASE_CA holds the certificate authority that signed it.
       ssl: local ? undefined : ca ? { ca } : { rejectUnauthorized: false },
-      max: 3,
+      // Close each connection after one query.
+      maxUses: 1,
+      max: 5,
       connectionTimeoutMillis: 5000,
     }),
   });
 }
-
-// One client per process, kept across hot reloads.
-const shared = globalThis as unknown as { db?: PrismaClient };
-
-export const db = () => (shared.db ??= connect());

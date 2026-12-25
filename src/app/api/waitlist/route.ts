@@ -1,5 +1,5 @@
 import { isValid } from "i18n-iso-countries";
-import { fail, guard, parseEmail, readJson, reply } from "@/lib/server/http";
+import { fail, guard, parseEmail, readJson, reply, visitorCountry } from "@/lib/server/http";
 import { db } from "@/lib/server/db";
 
 const country = (value: unknown) => {
@@ -21,7 +21,7 @@ export async function POST(request: Request) {
       {
         email,
         // The host's IP lookup only covers visitors whose browser sent no country.
-        country: country(body.country) ?? country(request.headers.get("x-vercel-ip-country")),
+        country: country(body.country) ?? country(visitorCountry(request)),
       },
     ],
     skipDuplicates: true,
