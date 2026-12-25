@@ -43,3 +43,6 @@ next-env.d.ts
 
 # local tooling notes
 AGENTS.md
+
+# generated database client
+/src/generated/
