@@ -8,6 +8,15 @@
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "sonicmint-waitlist" }],
   "images": { "binding": "IMAGES" },
+  // How the Worker reaches Supabase. Query caching is off, so stats and logins are never stale.
+  // `pnpm preview` uses the Docker database instead.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "ae942b7108fa4b0dbd1d30536eb56ca4",
+      "localConnectionString": "postgresql://postgres:postgres@localhost:5434/sonicmint_waitlist"
+    }
+  ],
   // Variables set in the Cloudflare dashboard survive a deploy.
   "keep_vars": true,
   "observability": { "enabled": true }
